@@ -1,0 +1,13 @@
+[package]
+name = "faintohm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "faintohm"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }
+tokio = { version = "1.40", features = ["rt-multi-thread", "net", "time", "io-util", "sync", "macros"] }
+socket2 = { version = "0.5", features = ["all"] }
