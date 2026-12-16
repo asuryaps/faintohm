@@ -1,0 +1,20 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "faintohm"
+version = "0.1.0"
+description = "Low-footprint async port scanner and packet inspector built in Rust and Python"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+faintohm = "faintohm.cli:main"
+
+[tool.maturin]
+python-source = "python"
+module-name = "faintohm._core"
